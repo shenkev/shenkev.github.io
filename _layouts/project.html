@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<main id="main" class="project-page">
+  <p class="project-label">{{ page.label | escape }}</p>
+  <h1>{{ page.title | escape }}</h1>
+  {{ content }}
+  <a href="{{ '/' | relative_url }}#research">Back to research</a>
+</main>

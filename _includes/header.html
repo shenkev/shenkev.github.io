@@ -1,0 +1,20 @@
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.data.profile.header_name | escape }}</a>
+        <nav aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}#research">Research</a>
+          <a href="{{ '/' | relative_url }}#publications">Publications</a>
+          <a href="{{ '/' | relative_url }}#personal-life">Personal life</a>
+          <details class="projects-dropdown">
+            <summary>Projects</summary>
+            <ul class="projects-menu">
+              {% assign projects = site.pages | where: "layout", "project" | sort: "order" %}
+              {% for project in projects %}
+              <li><a href="{{ project.url | relative_url }}"{% if page.url == project.url %} aria-current="page"{% endif %}>{{ project.title | escape }}</a></li>
+              {% endfor %}
+            </ul>
+          </details>
+        </nav>
+      </div>
+    </header>
+

@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<main id="main" class="page">
+  {% include profile.html %}
+  <div class="biography">
+    {% assign about = site.sections | where: "slug", "about" | first %}
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">{{ about.title }}</h2>
+      {{ about.content | markdownify }}
+    </section>
+    <div class="academic-details">
+      {% for slug in page.details %}
+      {% assign detail = site.sections | where: "slug", slug | first %}
+      <section id="{{ slug }}" class="{{ slug }}-content" aria-labelledby="{{ slug }}-title">
+        <h2 id="{{ slug }}-title">{{ detail.title }}</h2>
+        {{ detail.content | markdownify }}
+      </section>
+      {% endfor %}
+    </div>
+  </div>
+  {% for slug in page.sections %}
+  {% assign section = site.sections | where: "slug", slug | first %}
+  <section class="home-section" id="{{ slug }}" aria-labelledby="{{ slug }}-title">
+    <h2 id="{{ slug }}-title">{{ section.title }}</h2>
+    <div class="section-copy">{{ section.content | markdownify }}</div>
+  </section>
+  {% endfor %}
+</main>

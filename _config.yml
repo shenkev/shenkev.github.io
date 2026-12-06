@@ -1,0 +1,14 @@
+title: Kevin Shen
+description: Kevin Shen, PhD student at the Max Planck Institute for Biological Cybernetics.
+url: https://shenkev.github.io
+baseurl: ""
+markdown: kramdown
+collections:
+  sections:
+    output: false
+exclude:
+  - AGENTS.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
