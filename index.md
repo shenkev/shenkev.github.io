@@ -1,6 +1,6 @@
 ---
 layout: home
 title: Computational Neuroscience
-details: [interests, education]
+details: [news, education]
 sections: [research, publications, personal-life]
 ---

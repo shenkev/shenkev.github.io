@@ -2,14 +2,15 @@
 title: Education
 ---
 
-### PhD studies (ongoing)
+### PhD candidate 2024-present
 
 Max Planck Institute for Biological Cybernetics  
 Supervisor: [Peter Dayan](https://www.mpg.de/12309370/biological-cybernetics-dayan)
 
-### MSc in Machine Learning
+### MSc in Computer Science
 
-University of Toronto
+University of Toronto   
+Computer vision and Machine Learning
 
 ### Bachelor’s in Engineering Physics
 

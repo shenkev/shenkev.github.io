@@ -7,7 +7,7 @@ A minimal academic website built with Jekyll for GitHub Pages. Text is written i
 | File | Content |
 | --- | --- |
 | `_sections/about.md` | Biography |
-| `_sections/interests.md` | Research interests |
+| `_sections/news.md` | News and updates |
 | `_sections/education.md` | Degrees and institutions |
 | `_sections/research.md` | Research section |
 | `_sections/publications.md` | Publications |
