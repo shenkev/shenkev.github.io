@@ -7,14 +7,14 @@ layout: default
     {% assign about = site.sections | where: "slug", "about" | first %}
     <section id="about" aria-labelledby="about-title">
       <h2 id="about-title">{{ about.title }}</h2>
-      {{ about.content | markdownify }}
+      {{ about.content }}
     </section>
     <div class="academic-details">
       {% for slug in page.details %}
       {% assign detail = site.sections | where: "slug", slug | first %}
       <section id="{{ slug }}" class="{{ slug }}-content" aria-labelledby="{{ slug }}-title">
         <h2 id="{{ slug }}-title">{{ detail.title }}</h2>
-        {{ detail.content | markdownify }}
+        {{ detail.content }}
       </section>
       {% endfor %}
     </div>
@@ -23,7 +23,7 @@ layout: default
   {% assign section = site.sections | where: "slug", slug | first %}
   <section class="home-section" id="{{ slug }}" aria-labelledby="{{ slug }}-title">
     <h2 id="{{ slug }}-title">{{ section.title }}</h2>
-    <div class="section-copy">{{ section.content | markdownify }}</div>
+    <div class="section-copy">{{ section.content }}</div>
   </section>
   {% endfor %}
 </main>

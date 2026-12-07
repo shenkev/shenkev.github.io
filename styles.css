@@ -10,6 +10,8 @@
   text-rendering: optimizeLegibility;
 }
 * { box-sizing: border-box; }
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: .25rem; }
+.section-copy, .biography, .academic-details > section { min-width: 0; }
 body { margin: 0; font-size: 1.0625rem; line-height: 1.7; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 5px; }
@@ -65,7 +67,9 @@ h3 { margin: 0 0 .2rem; font-size: 1.0625rem; line-height: 1.5; font-weight: 400
 nav { align-items: center; flex-wrap: wrap; }
 section, #main { scroll-margin-top: 9rem; }
 .projects-dropdown { position: relative; color: #47545e; }
-.projects-dropdown summary { cursor: pointer; }
+.projects-dropdown summary { cursor: pointer; display: flex; align-items: center; gap: .65rem; list-style: none; }
+.projects-dropdown summary::-webkit-details-marker { display: none; }
+.projects-dropdown summary::after { content: ""; width: .5rem; height: .5rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-.15rem) rotate(45deg); }
 .projects-dropdown summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
 .projects-menu { position: absolute; right: 0; top: 100%; min-width: 160px; margin: .6rem 0 0; padding: .5rem; list-style: none; background: #fff; border: 1px solid #e7e9ed; border-radius: 4px; box-shadow: 0 5px 16px #0000000d; }
 .projects-menu a { display: block; padding: .5rem .75rem; white-space: nowrap; }

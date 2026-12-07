@@ -6,7 +6,7 @@ I am a PhD student in the [Computational Neuroscience unit](https://www.kyb.tueb
 
 I am an interdisciplinary researcher focusing on computational cognitive neuroscience and artificial intelligence, specifically decision-making and Bayesian reinforcement learning. Currently I have two (related) primary research agendas:
 
-1. Meta-control and meta-cognition. [Paper outlining research agenda](https://www.psyarxiv.org/preprint/ma2ts/v1).
-2. Hierarchical reinforcement learning and analogies. [Paper outlining research agenda](https://arxiv.org/abs/2507.16511).
+1. Meta-control and meta-cognition. ([Paper outlining research agenda](https://www.psyarxiv.org/preprint/ma2ts/v1)).
+2. Hierarchical reinforcement learning and analogies. ([Paper outlining research agenda](https://arxiv.org/abs/2507.16511)).
 
 You can find more details about my research under the **Research** tab, and specific projects under the **Projects** tabs.

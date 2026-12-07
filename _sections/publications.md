@@ -15,17 +15,17 @@ title: Publications
 
 - [M³: Meta-cognition and Meta-control with Markov Decision Processes](https://www.psyarxiv.org/preprint/ma2ts/v1)  
   **T. Shen**, P. Dayan  
-  *OSF*.
+  *PsyArXiv (preprint)*.
 
 ### 2025
 
 - [Analogy making as amortised model construction](https://arxiv.org/abs/2507.16511)  
   D. G. Nagy, **T. Shen**, H. Zhou, C. M. Wu, P. Dayan  
-  *arXiv:2507.16511 (preprint)*.
+  *2026 Proceedings of the Annual Meeting of the Cognitive Science Society; arXiv:2507.16511 (preprint)*.
 
 - [Complexity in complexity: understanding visual complexity through structure, color, and surprise](https://arxiv.org/abs/2501.15890)  
   K. Sarıtaş, P. Dayan, **T. Shen**, S. S. Nath  
-  *arXiv:2501.15890 (preprint)*.
+  *2025 Proceedings of the Annual Meeting of the Cognitive Science Society; arXiv:2501.15890 (preprint)*.
 
 - [Individual differences in tail risk sensitive exploration using Bayes-adaptive Markov decision processes](https://elifesciences.org/articles/100366)  
   **T. Shen**, P. Dayan  
@@ -36,7 +36,7 @@ title: Publications
 - [Simplicity in complexity: Explaining visual complexity using deep segmentation models](https://arxiv.org/abs/2403.03134)  
   **T. Shen**\*, S. S. Nath\*, A. Brielmann, P. Dayan  
   \*Joint first authors.  
-  *arXiv:2403.03134 (preprint)*.
+  *2024 Proceedings of the Annual Meeting of the Cognitive Science Society; arXiv:2403.03134 (preprint)*.
 
 ### 2023
 

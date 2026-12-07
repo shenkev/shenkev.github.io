@@ -3,6 +3,8 @@ description: Kevin Shen, PhD student at the Max Planck Institute for Biological 
 url: https://shenkev.github.io
 baseurl: ""
 markdown: kramdown
+kramdown:
+  math_engine: mathjax
 collections:
   sections:
     output: false
