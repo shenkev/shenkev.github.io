@@ -89,3 +89,14 @@ $$
 ```
 
 Write these directly in `_sections/*.md` or project Markdown files, without code fences. Use `\mid` or `\vert` instead of a literal pipe in inline equations to avoid Markdown table parsing. This supports LaTeX math notation, not full LaTeX documents or arbitrary packages. See [Kramdown math syntax](https://kramdown.gettalong.org/syntax.html#math-blocks) and [MathJax](https://docs.mathjax.org/en/v4.0/web/start.html).
+
+## Figure size and alignment
+
+Each project figure has an attribute line immediately beneath it (no blank line). This sets the width and alignment of the enclosing paragraph, preserving the clickable full-size image:
+
+```markdown
+[![Figure description](https://example.com/figure.svg)](https://example.com/figure.svg)
+{: .figure-center style="width: 80%;"}
+```
+
+Change `figure-center` to `figure-left` or `figure-right`. Set `width` to a percentage of the content column, such as `60%`, or a fixed size such as `480px`. All figures are capped at the available width on small screens. These alignments position the figure without wrapping text around it. At `100%` width, all three alignments look the same; choose a smaller width to see the alignment.

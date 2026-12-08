@@ -117,3 +117,15 @@ section, #main { scroll-margin-top: 9rem; }
 .news-content li + li { margin-top: .75rem; }
 .biography strong, .section-copy strong { font-weight: 600; }
 .section-copy > :first-child { margin-top: 0; }
+
+/* Keep project figures readable within the existing content column. */
+.project-page img { display: block; max-width: 100%; height: auto; margin: 2rem auto; }
+
+/* Markdown figure attributes apply to the enclosing paragraph. */
+.project-page .figure-left,
+.project-page .figure-center,
+.project-page .figure-right { display: block; max-width: 100%; margin-top: 2rem; margin-bottom: 2rem; }
+.project-page .figure-left { margin-left: 0; margin-right: auto; }
+.project-page .figure-center { margin-left: auto; margin-right: auto; }
+.project-page .figure-right { margin-left: auto; margin-right: 0; }
+.project-page :is(.figure-left, .figure-center, .figure-right) img { width: 100%; height: auto; margin: 0; }
