@@ -21,6 +21,19 @@ body { margin: 0; font-size: 1.0625rem; line-height: 1.75; }
 a { color: var(--accent); text-decoration: none; text-decoration-thickness: 1px; text-underline-offset: .2em; text-decoration-skip-ink: auto; }
 a:hover { text-decoration: underline; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+/* Content links share one treatment, regardless of their destination. */
+main a:not(.social-links a) {
+  color: #345D85;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: #A6B8C9;
+  text-underline-offset: 3px;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+main a:not(.social-links a):hover {
+  color: #1C3D60;
+  text-decoration-color: currentColor;
+}
 .site-header { border-bottom: 1px solid var(--rule); }
 .header-inner { max-width: 1280px; margin: auto; padding: 1.3rem 2rem; display: flex; justify-content: space-between; align-items: center; gap: 2rem; }
 .wordmark { color: var(--ink); font-size: 1.25rem; font-weight: 550; letter-spacing: -.025em; text-transform: uppercase; }
